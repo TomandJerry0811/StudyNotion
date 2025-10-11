@@ -172,7 +172,7 @@ const Footer = () => {
             })}
           </div>
 
-          <div className="text-center">Made by Paritosh Wandhare</div>
+          <div className="text-center">Made by Mohit</div>
         </div>
       </div>
     </div>

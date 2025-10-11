@@ -24,7 +24,7 @@ const OtpSchema = new mongoose.Schema({
 // function => to send emails
 async function sendVerificationEmail(email,otp){
     try{
-        const mailResponse = await mailSender(email,"Verfication email from Paritosh",emailTemplate(otp))
+        const mailResponse = await mailSender(email,"Verfication email from Mohit",emailTemplate(otp))
             console.log("mail sent successfully: ",mailResponse)
     }
     catch(error){
